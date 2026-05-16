@@ -1,0 +1,128 @@
+{
+  "name": "fake-image",
+  "version": "0.0.1",
+  "description": "Generate fake image files. Useful for testing image processing applications.",
+  "license": "MIT",
+  "author": {
+    "name": "Jon Schlinkert",
+    "email": "github@sellside.com",
+    "url": "https://github.com/jonschlinkert"
+  },
+  "repository": "jonschlinkert/fake-image",
+  "homepage": "https://github.com/jonschlinkert/fake-image",
+  "bugs": {
+    "url": "https://github.com/jonschlinkert/fake-image/issues"
+  },
+  "scripts": {
+    "clean": "rm -rf dist",
+    "eslint": "npx eslint --ext .ts .",
+    "test": "mocha --import=tsx 'test/**/*.test.ts' --exit",
+    "tsup": "npm run clean && npx tsup"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./*": {
+      "import": "./dist/*.mjs",
+      "require": "./dist/*.js"
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@jonschlinkert/media-size": "^1.0.0",
+    "@types/node": "^25.8.0",
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0",
+    "gulp-format-md": "^2.0.0",
+    "jiti": "^2.7.0",
+    "mocha": "^11.7.5",
+    "prettier": "^3.8.3",
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.3"
+  },
+  "keywords": [
+    "image",
+    "picture",
+    "generate",
+    "fake",
+    "media",
+    "avif",
+    "avifs",
+    "bmp",
+    "cur",
+    "dds",
+    "dib",
+    "gif",
+    "heic",
+    "heics",
+    "heif",
+    "heifs",
+    "icb",
+    "icns",
+    "ico",
+    "j2c",
+    "j2k",
+    "jfi",
+    "jfif",
+    "jif",
+    "jp2",
+    "jpc",
+    "jpe",
+    "jpeg",
+    "jpf",
+    "jpg",
+    "jpm",
+    "jxl",
+    "ktx",
+    "ktx2",
+    "mj2",
+    "pam",
+    "pbm",
+    "pfm",
+    "pgm",
+    "png",
+    "pnm",
+    "ppm",
+    "psd",
+    "svg",
+    "svgz",
+    "tga",
+    "tif",
+    "tiff",
+    "vda",
+    "vst",
+    "webp"
+  ],
+  "verb": {
+    "toc": false,
+    "layout": "default",
+    "tasks": [
+      "readme"
+    ],
+    "plugins": [
+      "gulp-format-md"
+    ],
+    "reflinks": [
+      "verb"
+    ],
+    "related": {
+      "list": [
+        "fake-image",
+        "video-size",
+        "@jonschlinkert/media-size"
+      ]
+    },
+    "lint": {
+      "reflinks": true
+    }
+  }
+}
