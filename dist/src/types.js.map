@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../src/types.ts"],"sourcesContent":["export type CreateFakeImageFileOptions = {\n  width: number;\n  height: number;\n  color?: string;\n};\n"],"mappings":";;;;;;;;;;;;;;;;AAAA;AAAA;","names":[]}

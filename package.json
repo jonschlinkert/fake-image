@@ -1,7 +1,7 @@
 {
   "name": "fake-image",
   "version": "0.0.1",
-  "description": "Generate fake image files. Useful for testing image processing applications.",
+  "description": "Generate fake image files and buffers. Useful for generating fixtures for unit tests for image libraries. Supports PNG, JPEG, GIF, WebP, SVG, and many other image formats.",
   "license": "MIT",
   "author": {
     "name": "Jon Schlinkert",
@@ -16,20 +16,25 @@
   "scripts": {
     "clean": "rm -rf dist",
     "eslint": "npx eslint --ext .ts .",
+    "prepack": "npm run tsup",
+    "verb": "pnpm --package=verbose/verb#dev --package=verb-generate-readme dlx verb",
     "test": "mocha --import=tsx 'test/**/*.test.ts' --exit",
     "tsup": "npm run clean && npx tsup"
   },
   "main": "dist/index.js",
   "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
   "files": [
     "dist"
   ],
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/index.mjs",
       "require": "./dist/index.js"
     },
     "./*": {
+      "types": "./dist/*.d.ts",
       "import": "./dist/*.mjs",
       "require": "./dist/*.js"
     }
@@ -50,17 +55,17 @@
     "typescript-eslint": "^8.59.3"
   },
   "keywords": [
-    "image",
-    "picture",
-    "generate",
-    "fake",
-    "media",
+    "@generate",
     "avif",
     "avifs",
     "bmp",
     "cur",
     "dds",
     "dib",
+    "fake",
+    "fixture",
+    "fixtures",
+    "generate",
     "gif",
     "heic",
     "heics",
@@ -69,6 +74,8 @@
     "icb",
     "icns",
     "ico",
+    "image",
+    "images",
     "j2c",
     "j2k",
     "jfi",
@@ -84,17 +91,21 @@
     "jxl",
     "ktx",
     "ktx2",
+    "media",
     "mj2",
     "pam",
     "pbm",
     "pfm",
     "pgm",
+    "picture",
     "png",
     "pnm",
     "ppm",
     "psd",
     "svg",
     "svgz",
+    "test",
+    "testing",
     "tga",
     "tif",
     "tiff",
@@ -102,6 +113,7 @@
     "vst",
     "webp"
   ],
+  "workflow": {},
   "verb": {
     "toc": false,
     "layout": "default",
@@ -116,7 +128,8 @@
     ],
     "related": {
       "list": [
-        "fake-image",
+        "fake-audio",
+        "fake-video",
         "video-size",
         "@jonschlinkert/media-size"
       ]

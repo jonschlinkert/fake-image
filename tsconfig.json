@@ -1,10 +1,10 @@
 {
   "compilerOptions": {
-    "allowJs": true,
     "allowSyntheticDefaultImports": true,
     "checkJs": false,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
+    "ignoreDeprecations": "6.0",
     "isolatedModules": true,
     "lib": ["ES2022"],
     "module": "NodeNext",
@@ -14,6 +14,7 @@
       "~/*": ["./src/*"]
     },
     "resolveJsonModule": true,
+    "rootDir": ".",
     "rootDirs": ["."],
     "strict": true,
     "target": "ES2022",

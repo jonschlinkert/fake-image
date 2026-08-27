@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { createFakeImageFile } from '~/fake-image';
+import { fakeImageFile } from '~/fake-image';
 
 const dir = path.resolve(__dirname, '../fixtures');
 
@@ -60,7 +60,7 @@ export async function createImages() {
       continue;
     }
 
-    await createFakeImageFile(filepath, {
+    await fakeImageFile(filepath, {
       width: image.width,
       height: image.height
     });
