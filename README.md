@@ -203,6 +203,8 @@ $ npm install -g verbose/verb#dev verb-generate-readme && verb
 
 You might also be interested in these projects:
 
+* [fake-audio](https://www.npmjs.com/package/fake-audio): Generate fake audio files and buffers. Useful for generating fixtures for unit tests for audio… [more](https://github.com/jonschlinkert/fake-audio) | [homepage](https://github.com/jonschlinkert/fake-audio "Generate fake audio files and buffers. Useful for generating fixtures for unit tests for audio libraries. Supports WAV, MP3, M4A, Ogg, FLAC, and 9 other audio formats.")
+* [fake-video](https://www.npmjs.com/package/fake-video): Generate fake video files and buffers. Useful for generating fixtures for unit tests for video… [more](https://github.com/jonschlinkert/fake-video) | [homepage](https://github.com/jonschlinkert/fake-video "Generate fake video files and buffers. Useful for generating fixtures for unit tests for video libraries. Supports MP4, WebM, MKV, MOV, AVI, FLV, MPEG, 3GP, OGV, WMV, ASF, and MPEG-TS.")
 * [video-size](https://www.npmjs.com/package/video-size): Get the width and height of a video. | [homepage](https://github.com/jonschlinkert/video-size "Get the width and height of a video.")
 
 ### Author

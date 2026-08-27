@@ -1,6 +1,6 @@
 {
   "name": "fake-image",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "Generate fake image files and buffers. Useful for generating fixtures for unit tests for image libraries. Supports PNG, JPEG, GIF, WebP, SVG, and many other image formats.",
   "license": "MIT",
   "author": {
